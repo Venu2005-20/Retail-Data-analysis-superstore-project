@@ -1,0 +1,7 @@
+{
+  "project": "Superstore Sales & Profit Analysis",
+  "source_file": "Superstore_Final_Cleaned.csv",
+  "rows": 9994,
+  "columns": 22,
+  "table_name": "Superstore"
+}

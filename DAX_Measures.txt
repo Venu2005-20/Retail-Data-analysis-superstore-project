@@ -1,0 +1,10 @@
+-- Create these measures in Power BI: Modeling > New measure
+Total Sales = SUM('Superstore'[Sales])
+Total Profit = SUM('Superstore'[Profit])
+Total Orders = DISTINCTCOUNT('Superstore'[Order ID])
+Total Customers = DISTINCTCOUNT('Superstore'[Customer ID])
+Total Quantity = SUM('Superstore'[Quantity])
+Profit Margin % = DIVIDE([Total Profit], [Total Sales], 0)
+Average Order Value = DIVIDE([Total Sales], [Total Orders], 0)
+Average Discount = AVERAGE('Superstore'[Discount])
+Average Shipping Days = AVERAGE('Superstore'[Shipping Days])

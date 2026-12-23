@@ -1,0 +1,14 @@
+{
+  "name": "Superstore Analytics",
+  "dataColors": [
+    "#2563EB",
+    "#0F766E",
+    "#F59E0B",
+    "#7C3AED",
+    "#DC2626",
+    "#0891B2"
+  ],
+  "background": "#F7F9FC",
+  "foreground": "#172033",
+  "tableAccent": "#2563EB"
+}
